@@ -1,0 +1,15 @@
+# Private data, intermediate outputs, and regenerated figures (which can expose GPS)
+/data/*
+!/data/README.md
+/outputs/
+/figures/
+/submission.csv
+*.rds
+*.RData
+.Rhistory
+.Rproj.user/
+.Renviron
+.env
+.DS_Store
+__pycache__/
+.quarto/
