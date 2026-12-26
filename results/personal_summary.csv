@@ -1,0 +1,14 @@
+metric,value,unit
+original_observations,54278,observations
+valid_observations,54196,observations
+sessions,20,sessions
+sampling_days,11,days
+represented_duration,25.8,hours
+weighted_mean,18.7,ug/m3
+weighted_median,7.0,ug/m3
+weighted_p25,3,ug/m3
+weighted_p75,24,ug/m3
+weighted_p95,71.6,ug/m3
+maximum,340,ug/m3
+unweighted_mean,14.9,ug/m3
+unweighted_median,5.2,ug/m3

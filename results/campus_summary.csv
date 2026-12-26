@@ -1,0 +1,6 @@
+metric,value
+training_rows,256727
+test_rows,15937
+training_dates,28
+test_dates,10
+common_held_out_date_validation_rows,195020
